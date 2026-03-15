@@ -184,7 +184,7 @@ function App() {
           <div className="qr-section">
             <h3>Scan to Access Our Website</h3>
             <div className="qr-code">
-              <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://dulcet-taiyaki-073277.netlify.app" alt="QR Code" />
+              <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://fair-loan-approval-using-ml.netlify.app" alt="QR Code" />
             </div>
             <p>Scan this QR code to visit our website on your mobile device</p>
           </div>
