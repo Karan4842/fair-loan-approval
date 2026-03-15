@@ -13,7 +13,7 @@ function App() {
   });
 
   const [result, setResult] = useState("");
-  const [activeSection, setActiveSection] = useState("home");
+  // const [activeSection, setActiveSection] = useState("home"); // Removed unused variable
 
   const handleChange = (e) => {
     setForm({
@@ -44,7 +44,7 @@ function App() {
   };
 
   const scrollToSection = (section) => {
-    setActiveSection(section);
+    // setActiveSection(section); // Removed unused state update
     document.getElementById(section).scrollIntoView({ behavior: "smooth" });
   };
 
